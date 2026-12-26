@@ -67,6 +67,28 @@
             padding: 18px 50px; font-size: 22px; background-color: #5d4037; color: white;
             border: none; border-radius: 50px; cursor: pointer; font-weight: bold;
         }
+    
+        /* スマホ幅（縦）でも式とりんごが切れないようにする */
+        @media (max-width: 700px) {
+            .formula-container { gap: 8px; margin-bottom: 48px; font-size: 34px; }
+            .input-box { width: 62px; height: 62px; border-width: 3px; }
+            .stage-wrapper { padding: 40px 6px; }
+            .container { gap: 3px; padding: 12px; box-sizing: border-box; max-width: 100vw; }
+            .block-unit { width: calc((100vw - 72px) / 10); }
+            .block { width: 100%; height: auto; aspect-ratio: 1; box-sizing: border-box; font-size: 26px; }
+            .caterpillar { font-size: 20px; top: -6px; }
+            #sub-group-frame { transform: translateX(-14px); }
+            #sub-total-label { font-size: 24px; }
+            .controls { margin-top: 40px; }
+            .reset-btn { padding: 16px 38px; font-size: 20px; }
+        }
+
+        /* タブレット縦（820px前後）でもはみ出さないようにする */
+        @media (min-width: 701px) and (max-width: 900px) {
+            .container { gap: 6px; padding: 20px; box-sizing: border-box; }
+            .block-unit { width: calc((100vw - 150px) / 10); }
+            .block { width: 100%; height: auto; aspect-ratio: 1; box-sizing: border-box; }
+        }
     </style>
 </head>
 <body>
